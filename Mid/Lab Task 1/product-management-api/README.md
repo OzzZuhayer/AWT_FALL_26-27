@@ -4,7 +4,6 @@
 
 | Field | Details |
 |-------|---------|
-
 | **Name** | Zuhayer Hasan |
 | **ID** | 23-54267-3 |
 | **Section** | E |
